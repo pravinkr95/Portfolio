@@ -2,7 +2,7 @@
 
 A one-page personal website with an introduction, skills, projects and contact links.
 
-**Live site:** https://pravinkr95.github.io/portfolio/
+**Live site:** (https://github.com/pravinkr95/Portfolio/tree/main)
 
 ## What this project covers
 
